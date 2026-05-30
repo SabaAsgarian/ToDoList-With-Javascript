@@ -1,12 +1,6 @@
 # ToDoList-With-Javascript
 ToDoList-With-Javascript-with-Local-storage.
 
-
-
-
-
-
-
 ![todob](https://github.com/SabaAsgarian/ToDoList-With-Javascript/assets/166124662/f7e329bc-7a35-488e-904d-86d9162d5df4)
 
 
